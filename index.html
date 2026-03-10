@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☀️ Quyosh Panel Energiyasi - Sotib Olish va Sotish</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <div class="logo-icon">☀️</div>
+                <div class="logo-text">
+                    <span class="logo-main">QuyoshEnergy</span>
+                    <span class="logo-sub">Quyosh Panel Savdo</span>
+                </div>
+            </div>
+            <nav id="navbar">
+                <a href="#home">Bosh Sahifa</a>
+                <a href="#about">Biz Haqimizda</a>
+                <a href="#market">Bozor</a>
+                <a href="#buy">Sotib Olish</a>
+                <a href="#sell">Sotish</a>
+                <a href="#contact">Aloqa</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn-outline" onclick="openModal('loginModal')"><i class="fas fa-sign-in-alt"></i> Kirish</button>
+                <button class="btn-primary" onclick="openModal('registerModal')"><i class="fas fa-user-plus"></i> Ro'yxat</button>
+            </div>
+            <div class="burger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-badge"><i class="fas fa-leaf"></i> Ekologik Toza Energiya</div>
+            <h1>Quyosh Energiyasini<br><span class="highlight">Sotib Oling & Soting</span></h1>
+            <p>Quyosh panellaridan ishlab chiqarilgan elektr energiyasini qulay narxlarda sotib oling yoki ortiqcha energiyangizni daromad manbaiga aylantiring.</p>
+            <div class="hero-btns">
+                <a href="#buy" class="btn-primary btn-lg"><i class="fas fa-shopping-cart"></i> Sotib Olish</a>
+                <a href="#sell" class="btn-secondary btn-lg"><i class="fas fa-solar-panel"></i> Energiya Sotish</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num" data-target="2450">0</span>+
+                    <span class="stat-lbl">Faol Foydalanuvchi</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="8750">0</span>+
+                    <span class="stat-lbl">Muvaffaqiyatli Bitim</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="320">0</span>+
+                    <span class="stat-lbl">Quyosh Panel Egasi</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="15600">0</span>
+                    <span class="stat-lbl">kVt Sotilgan Energiya</span>
+                </div>
+            </div>
+        </div>
+        <div class="solar-animation">
+            <div class="sun">☀️</div>
+            <div class="panel-grid">
+                <div class="panel-cell"></div><div class="panel-cell"></div><div class="panel-cell"></div>
+                <div class="panel-cell"></div><div class="panel-cell"></div><div class="panel-cell"></div>
+                <div class="panel-cell"></div><div class="panel-cell"></div><div class="panel-cell"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon green"><i class="fas fa-leaf"></i></div>
+                    <h3>Ekologik Toza</h3>
+                    <p>Quyosh energiyasi CO₂ chiqindisiz va atrof-muhitga ziyonsiz elektr manbasidir.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon yellow"><i class="fas fa-coins"></i></div>
+                    <h3>Tejamkor</h3>
+                    <p>Quyosh energiyasini sotib olish an'anaviy elektr energiyasiga nisbatan 30-50% arzon.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon blue"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Ishonchli</h3>
+                    <p>Barcha bitimlar elektron shartnoma va himoyalangan to'lov tizimlari orqali.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon orange"><i class="fas fa-chart-line"></i></div>
+                    <h3>Daromadli</h3>
+                    <p>Ortiqcha energiyangizni soting, oylik qo'shimcha daromad oling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nima uchun <span class="highlight">QuyoshEnergy?</span></h2>
+                <p>O'zbekistonda quyosh paneli energiyasini sotib olish va sotish uchun eng ishonchli platforma</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="about-item">
+                        <div class="about-num">01</div>
+                        <div>
+                            <h4>Qulay Shart-Sharoitlar</h4>
+                            <p>Quyosh paneli egalari o'z energiyalarini bevosita iste'molchilarga taklif qiladi. Vositachisiz, to'g'ridan-to'g'ri savdo.</p>
+                        </div>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-num">02</div>
+                        <div>
+                            <h4>Real Vaqt Bozori</h4>
+                            <p>Narxlar real vaqtda yangilanib turadi. Eng qulay vaqtda sotib oling yoki soting.</p>
+                        </div>
+                    </div>
+                    <div class="about-item">
+                        <div class="about-num">03</div>
+                        <div>
+                            <h4>Davlat Qo'llab-Quvvatlovi</h4>
+                            <p>O'zbekiston hukumati qayta tiklanuvchi energiya sohasini keng qo'llab-quvvatlamoqda.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="energy-flow">
+                        <div class="flow-item source">
+                            <div class="flow-icon">🏠</div>
+                            <span>Quyosh Panel Egasi</span>
+                        </div>
+                        <div class="flow-arrow">
+                            <div class="arrow-line"></div>
+                            <div class="energy-dot"></div>
+                            <i class="fas fa-bolt flow-bolt"></i>
+                        </div>
+                        <div class="flow-item platform">
+                            <div class="flow-icon">☀️</div>
+                            <span>QuyoshEnergy Platforma</span>
+                        </div>
+                        <div class="flow-arrow">
+                            <div class="arrow-line"></div>
+                            <div class="energy-dot"></div>
+                            <i class="fas fa-bolt flow-bolt"></i>
+                        </div>
+                        <div class="flow-item buyer">
+                            <div class="flow-icon">🏢</div>
+                            <span>Energiya Xaridori</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Market Section -->
+    <section id="market" class="market">
+        <div class="container">
+            <div class="section-header">
+                <h2>Jonli <span class="highlight">Energiya Bozori</span></h2>
+                <p>Hozirgi bozor narxlari va mavjud takliflar</p>
+            </div>
+
+            <div class="market-ticker">
+                <div class="ticker-label"><i class="fas fa-signal"></i> JONLI</div>
+                <div class="ticker-content">
+                    <span>☀️ Quyosh: <strong>420 so'm/kVt</strong> <span class="up">▲ 2.1%</span></span>
+                    <span>💨 Shamol: <strong>380 so'm/kVt</strong> <span class="down">▼ 0.5%</span></span>
+                    <span>💧 Gidro: <strong>350 so'm/kVt</strong> <span class="up">▲ 1.2%</span></span>
+                    <span>🔥 Issiqlik: <strong>480 so'm/kVt</strong> <span class="up">▲ 3.0%</span></span>
+                    <span>☀️ Quyosh: <strong>420 so'm/kVt</strong> <span class="up">▲ 2.1%</span></span>
+                    <span>💨 Shamol: <strong>380 so'm/kVt</strong> <span class="down">▼ 0.5%</span></span>
+                </div>
+            </div>
+
+            <div class="market-overview">
+                <div class="market-card">
+                    <div class="mc-icon solar"><i class="fas fa-sun"></i></div>
+                    <div class="mc-data">
+                        <span class="mc-label">Quyosh Energiyasi</span>
+                        <span class="mc-price">420 so'm<small>/kVt</small></span>
+                        <span class="mc-change positive"><i class="fas fa-arrow-up"></i> +2.1%</span>
+                    </div>
+                </div>
+                <div class="market-card">
+                    <div class="mc-icon wind"><i class="fas fa-wind"></i></div>
+                    <div class="mc-data">
+                        <span class="mc-label">Shamol Energiyasi</span>
+                        <span class="mc-price">380 so'm<small>/kVt</small></span>
+                        <span class="mc-change negative"><i class="fas fa-arrow-down"></i> -0.5%</span>
+                    </div>
+                </div>
+                <div class="market-card">
+                    <div class="mc-icon hydro"><i class="fas fa-tint"></i></div>
+                    <div class="mc-data">
+                        <span class="mc-label">Gidro Energiya</span>
+                        <span class="mc-price">350 so'm<small>/kVt</small></span>
+                        <span class="mc-change positive"><i class="fas fa-arrow-up"></i> +1.2%</span>
+                    </div>
+                </div>
+                <div class="market-card">
+                    <div class="mc-icon thermal"><i class="fas fa-fire"></i></div>
+                    <div class="mc-data">
+                        <span class="mc-label">Issiqlik Energiyasi</span>
+                        <span class="mc-price">480 so'm<small>/kVt</small></span>
+                        <span class="mc-change positive"><i class="fas fa-arrow-up"></i> +3.0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="listings-header">
+                <h3>Mavjud Takliflar</h3>
+                <div class="filters">
+                    <select id="typeFilter" onchange="filterListings()">
+                        <option value="">Barcha turlar</option>
+                        <option value="solar">☀️ Quyosh</option>
+                        <option value="wind">💨 Shamol</option>
+                        <option value="hydro">💧 Gidro</option>
+                        <option value="thermal">🔥 Issiqlik</option>
+                    </select>
+                    <select id="regionFilter" onchange="filterListings()">
+                        <option value="">Barcha hududlar</option>
+                        <option value="tashkent">Toshkent</option>
+                        <option value="samarkand">Samarqand</option>
+                        <option value="bukhara">Buxoro</option>
+                        <option value="fergana">Farg'ona</option>
+                        <option value="navoi">Navoi</option>
+                    </select>
+                    <select id="sortFilter" onchange="filterListings()">
+                        <option value="default">Tartiblash</option>
+                        <option value="price-asc">Narx: Arzon → Qimmat</option>
+                        <option value="price-desc">Narx: Qimmat → Arzon</option>
+                        <option value="amount-desc">Miqdor: Ko'p → Kam</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="listings-grid" id="listingsGrid">
+                <!-- Loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="buy" class="buy-section">
+        <div class="container">
+            <div class="section-header light">
+                <h2>Energiya <span class="highlight">Sotib Olish</span></h2>
+                <p>Quyosh paneli energiyasini arzon va qulay narxlarda sotib oling</p>
+            </div>
+            <div class="buy-container">
+                <div class="buy-info">
+                    <h3>Nima uchun quyosh energiyasi sotib olish foydali?</h3>
+                    <ul class="benefit-list">
+                        <li><i class="fas fa-check-circle"></i> An'anaviy elektr energiyasidan 30-50% arzon</li>
+                        <li><i class="fas fa-check-circle"></i> Ekologik toza, CO₂ chiqindisi yo'q</li>
+                        <li><i class="fas fa-check-circle"></i> Barqaror narxlar, inflyatsiya ta'siri yo'q</li>
+                        <li><i class="fas fa-check-circle"></i> Mahalliy ishlab chiqaruvchilarga qo'llab-quvvatlash</li>
+                        <li><i class="fas fa-check-circle"></i> Elektron shartnoma va kafolat</li>
+                        <li><i class="fas fa-check-circle"></i> Click, Payme, bank kartasi orqali to'lov</li>
+                    </ul>
+                    <div class="price-compare">
+                        <div class="compare-item">
+                            <span class="compare-label">Davlat elektr tarmog'i</span>
+                            <span class="compare-price old">700 so'm/kVt</span>
+                        </div>
+                        <div class="compare-item highlight-compare">
+                            <span class="compare-label">☀️ Quyosh energiyamiz</span>
+                            <span class="compare-price new">420 so'm/kVt</span>
+                            <span class="compare-badge">40% tejaysiz!</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="buy-form-card">
+                    <h3><i class="fas fa-shopping-cart"></i> Sotib Olish Formasi</h3>
+                    <form onsubmit="purchaseEnergy(event)">
+                        <div class="form-group">
+                            <label><i class="fas fa-bolt"></i> Energiya turi</label>
+                            <select id="buyType" onchange="updatePrice()">
+                                <option value="solar" data-price="420">☀️ Quyosh energiyasi — 420 so'm/kVt</option>
+                                <option value="wind" data-price="380">💨 Shamol energiyasi — 380 so'm/kVt</option>
+                                <option value="hydro" data-price="350">💧 Gidro energiya — 350 so'm/kVt</option>
+                                <option value="thermal" data-price="480">🔥 Issiqlik energiyasi — 480 so'm/kVt</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-tachometer-alt"></i> Energiya miqdori (kVt)</label>
+                            <input type="number" id="buyAmount" placeholder="Masalan: 1000" min="1" max="100000" oninput="updatePrice()">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-map-marker-alt"></i> Yetkazib berish hududi</label>
+                            <select id="buyRegion">
+                                <option value="tashkent">Toshkent shahri</option>
+                                <option value="tashkent_r">Toshkent viloyati</option>
+                                <option value="samarkand">Samarqand viloyati</option>
+                                <option value="bukhara">Buxoro viloyati</option>
+                                <option value="fergana">Farg'ona viloyati</option>
+                                <option value="navoi">Navoi viloyati</option>
+                                <option value="andijan">Andijon viloyati</option>
+                                <option value="namangan">Namangan viloyati</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Ta'minot muddati</label>
+                            <select id="buyDuration">
+                                <option value="1">1 oy</option>
+                                <option value="3">3 oy</option>
+                                <option value="6">6 oy</option>
+                                <option value="12">1 yil</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-credit-card"></i> To'lov usuli</label>
+                            <div class="payment-options">
+                                <label class="payment-opt active" onclick="selectPayment(this, 'click')">
+                                    <input type="radio" name="payment" value="click" checked> Click
+                                </label>
+                                <label class="payment-opt" onclick="selectPayment(this, 'payme')">
+                                    <input type="radio" name="payment" value="payme"> Payme
+                                </label>
+                                <label class="payment-opt" onclick="selectPayment(this, 'card')">
+                                    <input type="radio" name="payment" value="card"> Bank Karta
+                                </label>
+                                <label class="payment-opt" onclick="selectPayment(this, 'transfer')">
+                                    <input type="radio" name="payment" value="transfer"> O'tkazma
+                                </label>
+                            </div>
+                        </div>
+                        <div class="price-box">
+                            <div class="price-row">
+                                <span>1 kVt narxi:</span>
+                                <span id="unitPriceDisplay">420 so'm</span>
+                            </div>
+                            <div class="price-row">
+                                <span>Miqdor:</span>
+                                <span id="amountDisplay">0 kVt</span>
+                            </div>
+                            <div class="price-divider"></div>
+                            <div class="price-row total-row">
+                                <span>Jami to'lov:</span>
+                                <span id="totalPriceDisplay" class="total-price">0 so'm</span>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full"><i class="fas fa-shopping-cart"></i> Sotib Olishni Tasdiqlash</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sell Section -->
+    <section id="sell" class="sell-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Energiya <span class="highlight">Sotish</span></h2>
+                <p>Ortiqcha quyosh energiyangizni bozorga chiqaring va qo'shimcha daromad oling</p>
+            </div>
+            <div class="sell-container">
+                <div class="sell-form-card">
+                    <h3><i class="fas fa-solar-panel"></i> Energiya Sotish E'loni</h3>
+                    <form onsubmit="listEnergy(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-user"></i> Sotuvchi ismi</label>
+                                <input type="text" id="sellerName" placeholder="Ism yoki kompaniya nomi" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-phone"></i> Telefon raqam</label>
+                                <input type="tel" id="sellerPhone" placeholder="+998 XX XXX-XX-XX" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-bolt"></i> Energiya turi</label>
+                            <select id="sellType">
+                                <option value="solar">☀️ Quyosh energiyasi</option>
+                                <option value="wind">💨 Shamol energiyasi</option>
+                                <option value="hydro">💧 Gidro energiya</option>
+                                <option value="thermal">🔥 Issiqlik energiyasi</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-tachometer-alt"></i> Miqdor (kVt)</label>
+                                <input type="number" id="sellAmount" placeholder="Masalan: 500" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-tag"></i> 1 kVt narxi (so'm)</label>
+                                <input type="number" id="sellPrice" placeholder="Masalan: 400" min="1" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-map-marker-alt"></i> Hudud</label>
+                                <select id="sellRegion">
+                                    <option value="tashkent">Toshkent shahri</option>
+                                    <option value="tashkent_r">Toshkent viloyati</option>
+                                    <option value="samarkand">Samarqand viloyati</option>
+                                    <option value="bukhara">Buxoro viloyati</option>
+                                    <option value="fergana">Farg'ona viloyati</option>
+                                    <option value="navoi">Navoi viloyati</option>
+                                    <option value="andijan">Andijon viloyati</option>
+                                    <option value="namangan">Namangan viloyati</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-calendar-alt"></i> Ta'minot muddati</label>
+                                <select id="supplyDuration">
+                                    <option value="1">1 oy</option>
+                                    <option value="3">3 oy</option>
+                                    <option value="6">6 oy</option>
+                                    <option value="12">1 yil</option>
+                                    <option value="unlimited">Cheksiz</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-solar-panel"></i> Panel quvvati (kVt)</label>
+                            <input type="number" id="panelCapacity" placeholder="Panel umumiy quvvati" min="1">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-info-circle"></i> Qo'shimcha ma'lumot</label>
+                            <textarea id="sellDescription" rows="3" placeholder="Panel soni, o'rnatilgan yil, kafolat va boshqa ma'lumotlar..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-secondary btn-full"><i class="fas fa-paper-plane"></i> E'lonni Joylash</button>
+                    </form>
+                </div>
+                <div class="sell-info">
+                    <h3>Energiya sotishning afzalliklari</h3>
+                    <div class="advantage-cards">
+                        <div class="adv-card">
+                            <div class="adv-icon"><i class="fas fa-money-bill-wave"></i></div>
+                            <div>
+                                <h4>Qo'shimcha Daromad</h4>
+                                <p>Ortiqcha ishlab chiqarilgan energiyani sotib oyiga 500,000 so'mgacha daromad oling.</p>
+                            </div>
+                        </div>
+                        <div class="adv-card">
+                            <div class="adv-icon"><i class="fas fa-recycle"></i></div>
+                            <div>
+                                <h4>Isrofni Kamaytirish</h4>
+                                <p>Ishlatilmagan energiyani to'g'ri yo'naltiring — isrof yo'q, daromad bor.</p>
+                            </div>
+                        </div>
+                        <div class="adv-card">
+                            <div class="adv-icon"><i class="fas fa-network-wired"></i></div>
+                            <div>
+                                <h4>Tarmoqqa Ulanish</h4>
+                                <p>Platformamiz orqali minglab potentsial xaridorlarga murojaat qiling.</p>
+                            </div>
+                        </div>
+                        <div class="adv-card">
+                            <div class="adv-icon"><i class="fas fa-file-contract"></i></div>
+                            <div>
+                                <h4>Rasmiy Shartnoma</h4>
+                                <p>Har bir bitim elektron shartnoma bilan raqamiy imzolangan holda amalga oshiriladi.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="earning-calc">
+                        <h4><i class="fas fa-calculator"></i> Daromad Kalkulyatori</h4>
+                        <div class="calc-row">
+                            <label>Panel quvvati (kVt):</label>
+                            <input type="number" id="calcCapacity" value="5" min="1" oninput="calcEarning()">
+                        </div>
+                        <div class="calc-row">
+                            <label>Kunlik quyosh soati:</label>
+                            <input type="number" id="calcHours" value="6" min="1" max="12" oninput="calcEarning()">
+                        </div>
+                        <div class="calc-result">
+                            <div class="calc-item">
+                                <span>Kunlik ishlab chiqarish:</span>
+                                <strong id="dailyProd">30 kVt</strong>
+                            </div>
+                            <div class="calc-item">
+                                <span>Oylik daromad:</span>
+                                <strong id="monthlyEarn" class="earn-highlight">378,000 so'm</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Biz bilan <span class="highlight">Bog'laning</span></h2>
+                <p>Savollaringiz bormi? Mutaxassislarimiz sizga yordam beradi.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p>+998 71 200-00-01</p>
+                            <p>+998 90 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@quyoshenergy.uz</p>
+                            <p>support@quyoshenergy.uz</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Manzil</h4>
+                            <p>Toshkent sh., Amir Temur shoh ko'chasi, 108-uy</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-btn telegram"><i class="fab fa-telegram"></i> Telegram</a>
+                        <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                        <a href="#" class="social-btn facebook"><i class="fab fa-facebook"></i> Facebook</a>
+                        <a href="#" class="social-btn youtube"><i class="fab fa-youtube"></i> YouTube</a>
+                    </div>
+                </div>
+                <div class="contact-form-card">
+                    <form onsubmit="sendMessage(event)">
+                        <div class="form-group">
+                            <label>Ismingiz</label>
+                            <input type="text" id="contactName" placeholder="To'liq ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Telefon / Email</label>
+                            <input type="text" id="contactContact" placeholder="+998 XX XXX-XX-XX yoki email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mavzu</label>
+                            <select id="contactTopic">
+                                <option>Energiya sotib olish bo'yicha savol</option>
+                                <option>Energiya sotish bo'yicha savol</option>
+                                <option>Texnik muammo</option>
+                                <option>Hamkorlik taklifi</option>
+                                <option>Boshqa</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Xabar</label>
+                            <textarea id="contactMessage" rows="4" placeholder="Xabaringizni yozing..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-full"><i class="fas fa-paper-plane"></i> Xabar Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">☀️</div>
+                        <div class="logo-text">
+                            <span class="logo-main">QuyoshEnergy</span>
+                            <span class="logo-sub">Quyosh Panel Savdo</span>
+                        </div>
+                    </div>
+                    <p>O'zbekistonda quyosh paneli energiyasini sotib olish va sotish uchun #1 platforma. Ekologik toza, iqtisodiy foydali.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Tez Havolalar</h4>
+                    <ul>
+                        <li><a href="#home">Bosh Sahifa</a></li>
+                        <li><a href="#market">Energiya Bozori</a></li>
+                        <li><a href="#buy">Sotib Olish</a></li>
+                        <li><a href="#sell">Sotish</a></li>
+                        <li><a href="#contact">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Qo'llanmalar</h4>
+                    <ul>
+                        <li><a href="#">Qanday sotib olish kerak?</a></li>
+                        <li><a href="#">Qanday sotish kerak?</a></li>
+                        <li><a href="#">Panel o'rnatish</a></li>
+                        <li><a href="#">Shartnoma namunasi</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Aloqa</h4>
+                    <p><i class="fas fa-phone"></i> +998 71 200-00-01</p>
+                    <p><i class="fas fa-envelope"></i> info@quyoshenergy.uz</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Toshkent, O'zbekiston</p>
+                    <p><i class="fas fa-clock"></i> Du-Sha: 9:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 QuyoshEnergy. Barcha huquqlar himoyalangan. | O'zbekiston</p>
+                <div class="footer-badges">
+                    <span class="badge">🌿 Yashil Energiya</span>
+                    <span class="badge">🔒 SSL Himoyalangan</span>
+                    <span class="badge">✅ Sertifikatlangan</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal-overlay" onclick="closeModalOutside(event, 'loginModal')">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal('loginModal')"><i class="fas fa-times"></i></button>
+            <div class="modal-logo">☀️</div>
+            <h2>Tizimga Kirish</h2>
+            <p>Hisobingizga kiring</p>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label>Telefon raqami yoki Email</label>
+                    <input type="text" placeholder="+998 XX XXX-XX-XX" required>
+                </div>
+                <div class="form-group">
+                    <label>Parol</label>
+                    <input type="password" placeholder="Parolingizni kiriting" required>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Kirish</button>
+                <p class="modal-switch">Hisobingiz yo'qmi? <a onclick="switchModal('loginModal','registerModal')">Ro'yxatdan o'ting</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal-overlay" onclick="closeModalOutside(event, 'registerModal')">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal('registerModal')"><i class="fas fa-times"></i></button>
+            <div class="modal-logo">☀️</div>
+            <h2>Ro'yxatdan O'tish</h2>
+            <p>Yangi hisob yarating</p>
+            <form onsubmit="handleRegister(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Ism</label>
+                        <input type="text" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Familiya</label>
+                        <input type="text" placeholder="Familiyangiz" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Telefon raqami</label>
+                    <input type="tel" placeholder="+998 XX XXX-XX-XX" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Foydalanuvchi turi</label>
+                    <select>
+                        <option>Xaridor (energiya sotib oluvchi)</option>
+                        <option>Sotuvchi (quyosh panel egasi)</option>
+                        <option>Ikkalasi ham</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Parol</label>
+                        <input type="password" placeholder="Parol yarating" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Tasdiqlash</label>
+                        <input type="password" placeholder="Parolni qayta kiriting" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Ro'yxatdan O'tish</button>
+                <p class="modal-switch">Hisobingiz bormi? <a onclick="switchModal('registerModal','loginModal')">Kirish</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg">Xabar</span>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal-overlay" onclick="closeModalOutside(event, 'orderModal')">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal('orderModal')"><i class="fas fa-times"></i></button>
+            <div id="orderContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
